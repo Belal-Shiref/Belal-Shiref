@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Belal 👋
 
-<!--
-**Belal-Shiref/Belal-Shiref** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Building Arabic-language AI tools for Egyptian students.
 
-Here are some ideas to get you started:
+### Featured
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Al-Moheeb History Bot** — a Telegram bot answering history questions from the textbook only, with page citations. (private, in beta)
+
+### Stack
+
+Python · Telegram Bot API · Gemini · SQLite · Flask
+
+---
+
+أبني أدوات ذكاء اصطناعي للطلاب المصريين.
